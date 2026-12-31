@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "id": "store:demo",
+      "name": "AKP153 Demo",
+      "version": "0.1.0",
+      "description": "内置示例插件（原生 A 协议）：绑定到按键后显示一张图，并在出现时申请亮度能力（会亮到 77%）。",
+      "author": "akp153",
+      "category": "示例",
+      "uuid": "com.akp153.demo",
+      "zip": "",
+      "url": "https://github.com/starkirby125918/akp153-plugins/releases/download/v0.1.0/com.akp153.demo.streamDeckPlugin",
+      "homepage": "https://github.com/starkirby125918/akp153-plugins",
+      "source": "store"
+    },
+    {
+      "id": "store:clock",
+      "name": "AKP153 Clock",
+      "version": "0.1.0",
+      "description": "时钟（原生 A 协议）：按键显示当前时间 HH:MM，点击切换日期。",
+      "author": "akp153",
+      "category": "工具",
+      "uuid": "com.akp153.clock",
+      "zip": "",
+      "url": "https://github.com/starkirby125918/akp153-plugins/releases/download/v0.1.0/com.akp153.clock.streamDeckPlugin",
+      "homepage": "https://github.com/starkirby125918/akp153-plugins",
+      "source": "store"
+    },
+    {
+      "id": "store:counter",
+      "name": "AKP153 Counter",
+      "version": "0.1.0",
+      "description": "计数器（原生 A 协议）：每按一次 +1，按键显示当前计数。",
+      "author": "akp153",
+      "category": "工具",
+      "uuid": "com.akp153.counter",
+      "zip": "",
+      "url": "https://github.com/starkirby125918/akp153-plugins/releases/download/v0.1.0/com.akp153.counter.streamDeckPlugin",
+      "homepage": "https://github.com/starkirby125918/akp153-plugins",
+      "source": "store"
+    }
+  ]
+}
