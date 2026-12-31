@@ -20,6 +20,7 @@ AKP153 主机（AJAZZ AKP153 / StreamDock 293S 的自研驱动与插件宿主，
 
 > 第三方插件均为各自作者发布的开源/免费插件，**本仓库只做目录索引，未逐个实测**；部分插件需要配套软件（如 HWiNFO、OBS、Home Assistant 等）或仅支持特定系统。安装前请自行判断来源可信度。
 > 已排除：仅 macOS 的插件、开发模板、与主机内置 `DEFAULT_GITHUB_SOURCES`（AudioSwitcher / HWiNFO / Flight Tracker / Text File Tools）重复的仓库、同 UUID 的重复仓库。
+> 另有少数旧版 **HTML 入口插件**（manifest `CodePath` 为 `.html`，Elgato SDK 4 之前）主机不支持——安装后插件页会提示 `HTML-only plugin` 且 `code_path_ok=false`，不会启动。
 
 ## catalog.json 格式
 
